@@ -1,14 +1,14 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet, RouterLink } from '@angular/router';
-import { ArticleListComponent } from './components/article-list/article-list.component';
+import { SeitenListComponent } from './components/seiten-list/seiten-list.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, RouterLink, ArticleListComponent],
+  imports: [RouterOutlet, RouterLink, SeitenListComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.less'
 })
 export class App {
-  protected readonly title = signal('Confluence');
+  protected readonly title = signal('Seiten Viewer');
 }

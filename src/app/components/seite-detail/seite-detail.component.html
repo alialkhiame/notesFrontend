@@ -1,0 +1,9 @@
+    <div class="seite-content">
+      @if (seite(); as s) {
+        <div class="body">
+          {{ s.text }}
+        </div>
+      } @else {
+        <p>Select a site to read.</p>
+      }
+    </div>

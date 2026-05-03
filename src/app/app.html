@@ -4,13 +4,12 @@
       <a routerLink="/">{{ title() }}</a>
     </div>
     <div class="navbar-actions">
-      <a routerLink="/articles/new" class="btn-create">Create Article</a>
     </div>
   </nav>
 
   <div class="main-layout">
     <aside class="sidebar-container">
-      <app-article-list></app-article-list>
+      <app-seiten-list></app-seiten-list>
     </aside>
     <main class="content-container">
       <router-outlet></router-outlet>

@@ -1,0 +1,21 @@
+<li class="tree-node">
+  <div class="node-content" (click)="toggle()">
+    <span *ngIf="node.children && node.children.length > 0" class="toggle-icon">
+      {{ expanded() ? '▼' : '▶' }}
+    </span>
+    <a [routerLink]="['/seiten', node.seitenId]"
+       routerLinkActive="active"
+       (click)="$event.stopPropagation()">
+      {{ node.title }}
+    </a>
+    <a [routerLink]="['/seiten/new']"
+       [queryParams]="{ parentId: node.seitenId }"
+       class="add-child-btn"
+       (click)="$event.stopPropagation()"
+       title="Add subpage">+</a>
+  </div>
+  <ul *ngIf="expanded() && node.children && node.children.length > 0" class="child-list">
+    <app-seiten-tree-node *ngFor="let child of node.children" [node]="child">
+    </app-seiten-tree-node>
+  </ul>
+</li>

@@ -1,0 +1,13 @@
+<div class="sidebar">
+  <div class="sidebar-header">
+    <h2>Seiten</h2>
+    <a routerLink="/seiten/new" class="add-btn" title="Add root page">+</a>
+  </div>
+  <ul class="seiten-tree">
+    @for (node of seitenTitleTree(); track node.id) {
+      <app-seiten-tree-node [node]="node"></app-seiten-tree-node>
+    } @empty {
+      <p>No sites found.</p>
+    }
+  </ul>
+</div>
