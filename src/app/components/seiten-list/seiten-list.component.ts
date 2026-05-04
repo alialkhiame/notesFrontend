@@ -10,7 +10,7 @@ import { SeitenTreeNodeComponent } from '../seiten-tree-node/seiten-tree-node.co
   standalone: true,
   imports: [CommonModule, SeitenTreeNodeComponent, RouterLink],
   templateUrl: './seiten-list.component.html',
-  styleUrl: './seiten-list.component.less'
+  styleUrl: './seiten-list.component.css'
 })
 export class SeitenListComponent {
   private readonly seitenService = inject(SeitenService);

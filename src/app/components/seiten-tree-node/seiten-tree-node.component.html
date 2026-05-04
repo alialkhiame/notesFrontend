@@ -1,10 +1,15 @@
 <li class="tree-node">
-  <div class="node-content" (click)="toggle()">
-    <span *ngIf="node.children && node.children.length > 0" class="toggle-icon">
+  <div class="node-content"
+       [class.active-node]="rla.isActive"
+       (click)="toggle()">
+    <span class="toggle-icon"
+          [class.expanded]="expanded()"
+          [style.visibility]="(node.children && node.children.length > 0) ? 'visible' : 'hidden'">
       {{ expanded() ? '▼' : '▶' }}
     </span>
     <a [routerLink]="['/seiten', node.seitenId]"
        routerLinkActive="active"
+       #rla="routerLinkActive"
        (click)="$event.stopPropagation()">
       {{ node.title }}
     </a>

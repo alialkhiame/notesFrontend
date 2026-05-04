@@ -8,7 +8,7 @@ import { SeitenTitleDto } from '../../models/seiten.model';
   standalone: true,
   imports: [CommonModule, RouterLink, RouterLinkActive],
   templateUrl: './seiten-tree-node.component.html',
-  styleUrl: './seiten-tree-node.component.less'
+  styleUrl: './seiten-tree-node.component.css'
 })
 export class SeitenTreeNodeComponent {
   @Input({ required: true }) node!: SeitenTitleDto;

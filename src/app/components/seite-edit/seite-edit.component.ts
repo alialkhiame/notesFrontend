@@ -10,7 +10,7 @@ import { CreateSeiteRequestDto } from '../../models/seiten.model';
   standalone: true,
   imports: [CommonModule, FormsModule],
   templateUrl: './seite-edit.component.html',
-  styleUrl: './seite-edit.component.less'
+  styleUrl: './seite-edit.component.css'
 })
 export class SeiteEditComponent {
   private readonly seitenService = inject(SeitenService);

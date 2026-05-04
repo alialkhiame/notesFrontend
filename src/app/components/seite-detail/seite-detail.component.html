@@ -1,9 +1,15 @@
-    <div class="seite-content">
-      @if (seite(); as s) {
-        <div class="body">
-          {{ s.text }}
-        </div>
-      } @else {
-        <p>Select a site to read.</p>
-      }
+<div class="seite-content" [class.animate-content]="true">
+  @if (seite(); as s) {
+
+    <h1 class="title">{{ s.title }}</h1>
+    <div class="body">
+      {{ s.text }}
     </div>
+  } @else {
+    <div class="empty-state">
+      <div class="empty-icon">📖</div>
+      <h3>No page selected</h3>
+      <p>Choose a page from the sidebar to start reading.</p>
+    </div>
+  }
+</div>

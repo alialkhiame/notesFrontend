@@ -8,6 +8,7 @@ export interface SeitenTitleDto {
 export interface SeiteDto {
   seitenId: number;
   text: string;
+  title: string;
 }
 
 export interface CreateSeiteRequestDto {

@@ -1,9 +1,23 @@
-<div class="app-container">
+@if (loading()) {
+  <div class="loader-overlay">
+    <div class="spring-loader"></div>
+    <p class="loader-text">Loading awesome things...</p>
+  </div>
+}
+
+<div class="app-container" [class.blurred]="loading()">
   <nav class="navbar">
     <div class="navbar-brand">
       <a routerLink="/">{{ title() }}</a>
     </div>
     <div class="navbar-actions">
+      <button type="button" class="theme-toggle" (click)="toggleTheme()" [title]="isDark() ? 'Switch to Light Mode' : 'Switch to Dark Mode'">
+        @if (isDark()) {
+          <span aria-hidden="true">&#9728;</span>
+        } @else {
+          <span aria-hidden="true">&#9790;</span>
+        }
+      </button>
     </div>
   </nav>
 
